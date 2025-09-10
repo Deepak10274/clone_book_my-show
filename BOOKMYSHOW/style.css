@@ -1,0 +1,244 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+
+.logo{
+   
+    display:flex;
+    justify-content: space-between;
+    background-color: rgb(223, 26, 26);
+    padding:1rem;
+}
+.left{
+    color:white;
+}
+.right button {
+    margin:2px;
+    font-size:15px;
+     background-color: rgb(215, 46, 46); 
+    color:white;
+    border:none;
+    padding-top:3px;
+    cursor:pointer;
+    margin-left:5px;
+    
+}
+.search{
+    padding:8px;
+    display:flex;
+    justify-content: center;
+    background-color: rgba(223, 191, 191, 0.685);
+    height:30px;
+}
+.searching{
+    width:300px;
+    padding:2px;
+    border-radius: 5px;
+    
+
+}
+.sbtn{
+    font-size: 15px;
+    margin-left:7px;
+    background-color: rgb(215, 46, 46);
+    color:white;
+    padding:5px;
+    border-radius: 10px;
+    
+}
+.hero{
+margin-top:10px;
+display:flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+height: 200px;
+background-image:url(./bg.jpg) ;
+background-repeat: repeat;
+
+}
+.tag{
+    color:white;
+    background-color: black;
+}
+.hero>button{
+    background-color: rgb(223, 42, 42);
+    border-radius: 2px;
+    padding:60x;
+    margin:6px;
+    border:none;
+    
+}
+.mover{
+    text-align: center;
+    margin-top:7px;
+    text-decoration: solid;
+    font-size: 17px;
+    font-weight: bold;
+}
+/* .singham{
+    height:300px;
+    width:200px;
+    border-radius: 10px;
+    margin-left:10px;
+    border:2px solid black;
+} */
+
+.images{
+    height:300px;
+    width:200px;
+    
+
+
+}
+.movies{
+    display:flex;
+    /* justify-content: center; */
+    overflow-x: scroll;
+}
+.card{
+    border:3px solid palevioletred;
+    background-color: antiquewhite;
+    border-radius: 10px;
+    text-align: center;
+    margin:5px;
+}
+.card h3{
+    font-size:20px;
+}
+
+.bot{
+    margin:20px;
+    text-align: center;
+
+}
+.bot >img{
+    max-width: 80%;
+
+}
+@media (max-width:650px)
+{
+    .logo{
+        flex-direction: column;
+        /* justify-content: center; */
+        align-items: center;
+    }
+}
+.live >h2{
+    margin-left:50px;
+    font-size: 30px;
+    margin-top:20px;
+}
+.event{
+    display:flex;
+    overflow-x: scroll;
+  
+}
+.card1{
+    border:3px solid white;
+    background-color: antiquewhite;
+    border-radius: 10px;
+    /* text-align: center; */
+    margin:5px;
+    display: flex;
+   
+    
+}
+.imge{
+    height:250px;
+    width:250px;
+}
+.pr{
+    height:550px;
+    background-color: rgb(43,49,72);
+
+}
+.icon{
+    font-size: 40px;
+    margin-left:50px;
+    height:100px;
+}
+.pre{
+  color:white;
+  font-size: 20px;
+  margin-left:30px;
+  margin-top:20px;
+}
+.card2{
+    display:flex;
+    overflow-x: scroll;
+}
+.image3{
+    border:2px solid black;
+    margin-top:20px;
+    margin-left:15px;
+    border-radius: 8px;
+    height:300px;
+    width:200px;
+    display:flex;
+    text-align: center;
+}
+.mn{
+    color:white;
+}
+.release{
+    text-align:center ;
+}
+.info{
+    height: 40px;
+    display:flex;
+    justify-content: space-between;
+    margin-top:3px;
+    background-color: rgba(223, 191, 191, 0.685);
+    
+  
+}
+.details>button
+{
+   
+    color:black;
+    border:none;
+    text-align: center;
+    font-size: 15px;
+    cursor: pointer;
+    background-color:rgba(230, 208, 208, 0.685);
+} 
+.details{
+    
+margin-left:30px;
+width:40%;
+padding-top:15px;
+display:flex;
+justify-content: space-between;
+margin-bottom: 9px;
+} 
+ .deta > button{
+  color:black;
+  border:none;
+  background-color:rgba(230, 208, 208, 0.685);
+  justify-content: space-between;
+  font-size: 15px;
+  margin-top:15px;
+  margin-left:30px;
+  cursor: pointer;
+} 
+.data{
+  display: flex;
+  width:30%;
+  justify-content:space-around;
+}
+.foot{
+    height:200px;
+    background-color:rgb(43,49,72);
+    margin-top: 10px;
+    padding-top: 50px;;
+   
+}
+.p1 {
+     text-align: center;
+    
+}
+.p2{
+    text-align: center;
+}
